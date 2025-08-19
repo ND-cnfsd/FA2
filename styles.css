@@ -1,0 +1,36 @@
+body {
+  background-image: url(Vero_Wallpaper_05_3840x2400.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+h1 {
+  text-align: center;
+  background-color:#5f9ea0;
+  font-family: 'Courier New', Courier, monospace;
+  border-style:dotted;
+  border-width: 2px;
+  border-color:blue;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 15px;
+  padding-right: 15px;
+  width: 250px;
+  margin-bottom: 20px;
+
+}
+p {
+  text-align; justify;
+  font-style: italic;
+  background-color:hsl(147,50%,47%);
+  padding: 20px;
+  border-width: 3px;
+  border-color: black;
+  border-style: dotted groove dashed solid;
+  width: 500px;
+}
+span {
+  font-style: bold italic;
+  color:rgb(255, 99, 71);
+  margin-left: 2px;
+  margin-right: 5px;
+}
